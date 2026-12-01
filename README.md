@@ -36,8 +36,7 @@
 
 | Forma | Dados |
 |---|---|
-| ☕ Buy Me a Coffee | Em breve |
-| 💸 Pix (chave aleatória) | `17d4c5c2-e8f8-4757-a0c3-ff42863cc876` |
+| 💸 Pix (chave aleatória) | `17d4c5c2-e8f8-4757-a0c3-ff42863cc876` (C6 Bank) |
 
 Obrigado por apoiar!
 
