@@ -25,6 +25,24 @@
 
 ---
 
+## 🤝 Como contribuir com os projetos
+
+1. Faça um fork do repositório
+2. Crie uma branch (`git checkout -b minha-feature`)
+3. Abra um Pull Request
+4. Encontrou um bug ou tem uma sugestão? Abra uma issue
+
+**Apoio financeiro:**
+
+| Forma | Dados |
+|---|---|
+| ☕ Buy Me a Coffee | Em breve |
+| 💸 Pix (chave aleatória) | `17d4c5c2-e8f8-4757-a0c3-ff42863cc876` |
+
+Obrigado por apoiar!
+
+---
+
 ## 📫 Contato
 
 - [LinkedIn](https://www.linkedin.com/in/albuquerqueleonardo/)
